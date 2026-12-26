@@ -1,0 +1,500 @@
+{
+ "v": 1,
+ "maj": "2026-12-26T16:30:00+01:00",
+ "saison": "2026-27",
+ "classement": {
+  "apres": 12,
+  "date": "2026-12-20",
+  "clubs": [
+   {
+    "c": "Section Paloise",
+    "pts": 42,
+    "j": 12,
+    "g": 9,
+    "n": 0,
+    "p": 3,
+    "bo": 5,
+    "bd": 1,
+    "bp": 458,
+    "bc": 307
+   },
+   {
+    "c": "Stade Toulousain",
+    "pts": 38,
+    "j": 12,
+    "g": 8,
+    "n": 0,
+    "p": 4,
+    "bo": 4,
+    "bd": 2,
+    "bp": 356,
+    "bc": 288
+   },
+   {
+    "c": "Lyon",
+    "pts": 36,
+    "j": 12,
+    "g": 8,
+    "n": 0,
+    "p": 4,
+    "bo": 3,
+    "bd": 1,
+    "bp": 374,
+    "bc": 330
+   },
+   {
+    "c": "Montpellier",
+    "pts": 33,
+    "j": 12,
+    "g": 7,
+    "n": 0,
+    "p": 5,
+    "bo": 4,
+    "bd": 1,
+    "bp": 344,
+    "bc": 253
+   },
+   {
+    "c": "UBB",
+    "pts": 32,
+    "j": 12,
+    "g": 7,
+    "n": 0,
+    "p": 5,
+    "bo": 4,
+    "bd": 0,
+    "bp": 326,
+    "bc": 267
+   },
+   {
+    "c": "RC Toulon",
+    "pts": 31,
+    "j": 12,
+    "g": 6,
+    "n": 0,
+    "p": 6,
+    "bo": 4,
+    "bd": 3,
+    "bp": 288,
+    "bc": 271
+   },
+   {
+    "c": "Bayonne",
+    "pts": 30,
+    "j": 12,
+    "g": 6,
+    "n": 0,
+    "p": 6,
+    "bo": 3,
+    "bd": 3,
+    "bp": 380,
+    "bc": 363
+   },
+   {
+    "c": "Clermont",
+    "pts": 28,
+    "j": 12,
+    "g": 6,
+    "n": 0,
+    "p": 6,
+    "bo": 1,
+    "bd": 3,
+    "bp": 298,
+    "bc": 300
+   },
+   {
+    "c": "La Rochelle",
+    "pts": 26,
+    "j": 12,
+    "g": 6,
+    "n": 0,
+    "p": 6,
+    "bo": 2,
+    "bd": 0,
+    "bp": 280,
+    "bc": 314
+   },
+   {
+    "c": "Stade Français",
+    "pts": 25,
+    "j": 12,
+    "g": 5,
+    "n": 1,
+    "p": 6,
+    "bo": 2,
+    "bd": 1,
+    "bp": 290,
+    "bc": 342
+   },
+   {
+    "c": "Racing 92",
+    "pts": 23,
+    "j": 12,
+    "g": 5,
+    "n": 0,
+    "p": 7,
+    "bo": 1,
+    "bd": 2,
+    "bp": 305,
+    "bc": 371
+   },
+   {
+    "c": "Castres",
+    "pts": 19,
+    "j": 12,
+    "g": 4,
+    "n": 0,
+    "p": 8,
+    "bo": 0,
+    "bd": 3,
+    "bp": 235,
+    "bc": 333
+   },
+   {
+    "c": "Perpignan",
+    "pts": 16,
+    "j": 12,
+    "g": 3,
+    "n": 0,
+    "p": 9,
+    "bo": 0,
+    "bd": 4,
+    "bp": 315,
+    "bc": 444
+   },
+   {
+    "c": "Vannes",
+    "pts": 16,
+    "j": 12,
+    "g": 3,
+    "n": 1,
+    "p": 8,
+    "bo": 1,
+    "bd": 1,
+    "bp": 292,
+    "bc": 358
+   }
+  ]
+ },
+ "matchs": [
+  {
+   "comp": "t14",
+   "date": "2026-09-05",
+   "heure": "21:15",
+   "dom": "UBB",
+   "ext": "Racing 92",
+   "j": 1,
+   "sd": 64,
+   "se": 5
+  },
+  {
+   "comp": "t14",
+   "date": "2026-09-13",
+   "heure": "21:05",
+   "dom": "Stade Toulousain",
+   "ext": "UBB",
+   "j": 2,
+   "sd": 48,
+   "se": 12
+  },
+  {
+   "comp": "t14",
+   "date": "2026-09-20",
+   "heure": "21:05",
+   "dom": "UBB",
+   "ext": "Stade Français",
+   "j": 3,
+   "sd": 40,
+   "se": 10
+  },
+  {
+   "comp": "t14",
+   "date": "2026-09-26",
+   "heure": "14:30",
+   "dom": "Perpignan",
+   "ext": "UBB",
+   "j": 4,
+   "sd": 38,
+   "se": 25
+  },
+  {
+   "comp": "t14",
+   "date": "2026-10-03",
+   "heure": "14:30",
+   "dom": "UBB",
+   "ext": "Lyon",
+   "j": 5,
+   "sd": 51,
+   "se": 28
+  },
+  {
+   "comp": "t14",
+   "date": "2026-10-10",
+   "heure": "21:05",
+   "dom": "Clermont",
+   "ext": "UBB",
+   "j": 6,
+   "sd": 22,
+   "se": 23
+  },
+  {
+   "comp": "t14",
+   "date": "2026-10-25",
+   "heure": "21:05",
+   "dom": "La Rochelle",
+   "ext": "UBB",
+   "j": 7,
+   "sd": 19,
+   "se": 25
+  },
+  {
+   "comp": "t14",
+   "date": "2026-10-31",
+   "heure": "16:35",
+   "dom": "UBB",
+   "ext": "Bayonne",
+   "j": 8,
+   "sd": 19,
+   "se": 14
+  },
+  {
+   "comp": "t14",
+   "date": "2026-11-08",
+   "heure": "15:00",
+   "dom": "Vannes",
+   "ext": "UBB",
+   "j": 9,
+   "sd": 23,
+   "se": 14
+  },
+  {
+   "comp": "t14",
+   "date": "2026-11-28",
+   "heure": "14:30",
+   "dom": "UBB",
+   "ext": "Montpellier",
+   "j": 10,
+   "sd": 40,
+   "se": 10
+  },
+  {
+   "comp": "t14",
+   "date": "2026-12-06",
+   "heure": "21:05",
+   "dom": "RC Toulon",
+   "ext": "UBB",
+   "j": 11,
+   "sd": 20,
+   "se": 6,
+   "essais": [
+    3,
+    0
+   ]
+  },
+  {
+   "comp": "t14",
+   "date": "2026-12-20",
+   "heure": "21:05",
+   "dom": "UBB",
+   "ext": "Section Paloise",
+   "j": 12,
+   "sd": 7,
+   "se": 30,
+   "essais": [
+    1,
+    4
+   ]
+  },
+  {
+   "comp": "t14",
+   "date": "2026-12-27",
+   "heure": "16:00",
+   "dom": "Castres",
+   "ext": "UBB",
+   "j": 13
+  },
+  {
+   "comp": "t14",
+   "date": "2027-01-02",
+   "heure": "16:35",
+   "dom": "UBB",
+   "ext": "Perpignan",
+   "j": 14
+  },
+  {
+   "comp": "t14",
+   "date": "2027-01-23",
+   "heure": null,
+   "dom": "Racing 92",
+   "ext": "UBB",
+   "j": 15
+  },
+  {
+   "comp": "t14",
+   "date": "2027-01-30",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "Vannes",
+   "j": 16
+  },
+  {
+   "comp": "t14",
+   "date": "2027-02-20",
+   "heure": null,
+   "dom": "Stade Français",
+   "ext": "UBB",
+   "j": 17
+  },
+  {
+   "comp": "t14",
+   "date": "2027-02-27",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "RC Toulon",
+   "j": 18
+  },
+  {
+   "comp": "t14",
+   "date": "2027-03-20",
+   "heure": null,
+   "dom": "Bayonne",
+   "ext": "UBB",
+   "j": 19
+  },
+  {
+   "comp": "t14",
+   "date": "2027-03-27",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "Stade Toulousain",
+   "j": 20
+  },
+  {
+   "comp": "t14",
+   "date": "2027-04-17",
+   "heure": null,
+   "dom": "Montpellier",
+   "ext": "UBB",
+   "j": 21
+  },
+  {
+   "comp": "t14",
+   "date": "2027-04-24",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "La Rochelle",
+   "j": 22
+  },
+  {
+   "comp": "t14",
+   "date": "2027-05-08",
+   "heure": null,
+   "dom": "Section Paloise",
+   "ext": "UBB",
+   "j": 23
+  },
+  {
+   "comp": "t14",
+   "date": "2027-05-15",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "Clermont",
+   "j": 24,
+   "provisoire": true
+  },
+  {
+   "comp": "t14",
+   "date": "2027-05-29",
+   "heure": null,
+   "dom": "Lyon",
+   "ext": "UBB",
+   "j": 25
+  },
+  {
+   "comp": "t14",
+   "date": "2027-06-05",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "Castres",
+   "j": 26
+  },
+  {
+   "comp": "cc",
+   "date": "2026-10-16",
+   "heure": "21:00",
+   "dom": "Gloucester",
+   "ext": "UBB",
+   "j": 1,
+   "sd": 36,
+   "se": 36
+  },
+  {
+   "comp": "cc",
+   "date": "2026-12-13",
+   "heure": "16:15",
+   "dom": "UBB",
+   "ext": "Stormers",
+   "j": 2,
+   "sd": 31,
+   "se": 17,
+   "essais": [
+    5,
+    2
+   ]
+  },
+  {
+   "comp": "cc",
+   "date": "2027-01-10",
+   "heure": null,
+   "dom": "UBB",
+   "ext": "Munster",
+   "j": 3
+  },
+  {
+   "comp": "cc",
+   "date": "2027-01-16",
+   "heure": null,
+   "dom": "Bristol",
+   "ext": "UBB",
+   "j": 4
+  }
+ ],
+ "infos": [
+  {
+   "id": "2026-11-30-bielle-biarrey",
+   "date": "2026-11-30",
+   "type": "blessure",
+   "joueur": "Louis Bielle-Biarrey",
+   "semaines": 8,
+   "titre": "Bielle-Biarrey sorti sur civière",
+   "texte": "Louis Bielle-Biarrey est sorti sur civière ; une fracture du péroné droit est redoutée. Durée d’absence non communiquée, plusieurs semaines attendues.",
+   "source": "https://quoifaireabordeaux.com/lbb-blesse-coup-dur-ubb-plusieurs-ab/"
+  },
+  {
+   "id": "2026-12-21-depoortere",
+   "date": "2026-12-21",
+   "type": "blessure",
+   "joueur": "Nicolas Depoortere",
+   "semaines": 6,
+   "titre": "Depoortere touché au visage",
+   "texte": "Touché au visage contre Pau le 20 décembre, le centre Nicolas Depoortere pourrait souffrir d’une fracture du plancher orbital : environ six semaines d’absence possibles.",
+   "source": "https://www.rugbypass.com/news/depoortere-fracture-plancher-orbital/"
+  },
+  {
+   "id": "2026-12-21-classement-j12",
+   "date": "2026-12-21",
+   "type": "info",
+   "titre": "Pau seul en tête, l’UBB 5e",
+   "texte": "Après la défaite 7-30 contre Pau, l’UBB est 5e du Top 14 avec 32 points. Pau mène avec 42 points devant Toulouse (38) et Lyon (36).",
+   "source": "https://itsrugby.fr/competitions/top-14/"
+  },
+  {
+   "id": "2026-12-26-castres-ubb",
+   "date": "2026-12-26",
+   "type": "info",
+   "titre": "Castres – UBB dimanche à 16 h",
+   "texte": "13e journée : l’UBB se déplace à Castres, au stade Pierre-Fabre, dimanche 27 décembre à 16 h.",
+   "source": "https://itsrugby.fr/competitions/top-14/"
+  }
+ ]
+}
