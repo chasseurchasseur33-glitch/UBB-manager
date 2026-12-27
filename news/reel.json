@@ -1,178 +1,178 @@
 {
  "v": 1,
- "maj": "2026-12-27T06:37:00+01:00",
+ "maj": "2026-12-27T23:43:00+01:00",
  "saison": "2026-27",
  "classement": {
-  "apres": 12,
-  "date": "2026-12-20",
+  "apres": 13,
+  "date": "2026-12-27",
   "clubs": [
    {
     "c": "Section Paloise",
-    "pts": 42,
-    "j": 12,
-    "g": 9,
+    "pts": 46,
+    "j": 13,
+    "g": 10,
     "n": 0,
     "p": 3,
     "bo": 5,
     "bd": 1,
-    "bp": 458,
-    "bc": 307
+    "bp": 488,
+    "bc": 333
    },
    {
     "c": "Stade Toulousain",
-    "pts": 38,
-    "j": 12,
-    "g": 8,
+    "pts": 43,
+    "j": 13,
+    "g": 9,
     "n": 0,
     "p": 4,
-    "bo": 4,
+    "bo": 5,
     "bd": 2,
-    "bp": 356,
-    "bc": 288
-   },
-   {
-    "c": "Lyon",
-    "pts": 36,
-    "j": 12,
-    "g": 8,
-    "n": 0,
-    "p": 4,
-    "bo": 3,
-    "bd": 1,
-    "bp": 374,
-    "bc": 330
+    "bp": 387,
+    "bc": 294
    },
    {
     "c": "Montpellier",
-    "pts": 33,
-    "j": 12,
-    "g": 7,
+    "pts": 38,
+    "j": 13,
+    "g": 8,
     "n": 0,
     "p": 5,
-    "bo": 4,
+    "bo": 5,
     "bd": 1,
-    "bp": 344,
-    "bc": 253
+    "bp": 371,
+    "bc": 266
    },
    {
     "c": "UBB",
-    "pts": 32,
-    "j": 12,
-    "g": 7,
+    "pts": 37,
+    "j": 13,
+    "g": 8,
     "n": 0,
     "p": 5,
-    "bo": 4,
+    "bo": 5,
     "bd": 0,
-    "bp": 326,
-    "bc": 267
+    "bp": 371,
+    "bc": 284
+   },
+   {
+    "c": "Lyon",
+    "pts": 37,
+    "j": 13,
+    "g": 8,
+    "n": 0,
+    "p": 5,
+    "bo": 3,
+    "bd": 2,
+    "bp": 389,
+    "bc": 347
    },
    {
     "c": "RC Toulon",
     "pts": 31,
-    "j": 12,
+    "j": 13,
     "g": 6,
     "n": 0,
-    "p": 6,
+    "p": 7,
     "bo": 4,
     "bd": 3,
-    "bp": 288,
-    "bc": 271
+    "bp": 294,
+    "bc": 302
    },
    {
     "c": "Bayonne",
     "pts": 30,
-    "j": 12,
+    "j": 13,
     "g": 6,
     "n": 0,
-    "p": 6,
+    "p": 7,
     "bo": 3,
     "bd": 3,
-    "bp": 380,
-    "bc": 363
+    "bp": 393,
+    "bc": 390
    },
    {
     "c": "Clermont",
-    "pts": 28,
-    "j": 12,
+    "pts": 29,
+    "j": 13,
     "g": 6,
     "n": 0,
-    "p": 6,
+    "p": 7,
     "bo": 1,
-    "bd": 3,
-    "bp": 298,
-    "bc": 300
-   },
-   {
-    "c": "La Rochelle",
-    "pts": 26,
-    "j": 12,
-    "g": 6,
-    "n": 0,
-    "p": 6,
-    "bo": 2,
-    "bd": 0,
-    "bp": 280,
-    "bc": 314
+    "bd": 4,
+    "bp": 324,
+    "bc": 330
    },
    {
     "c": "Stade Français",
-    "pts": 25,
-    "j": 12,
-    "g": 5,
+    "pts": 29,
+    "j": 13,
+    "g": 6,
     "n": 1,
     "p": 6,
     "bo": 2,
     "bd": 1,
-    "bp": 290,
-    "bc": 342
+    "bp": 329,
+    "bc": 379
+   },
+   {
+    "c": "La Rochelle",
+    "pts": 27,
+    "j": 13,
+    "g": 6,
+    "n": 0,
+    "p": 7,
+    "bo": 2,
+    "bd": 1,
+    "bp": 310,
+    "bc": 346
    },
    {
     "c": "Racing 92",
-    "pts": 23,
-    "j": 12,
+    "pts": 24,
+    "j": 13,
     "g": 5,
     "n": 0,
-    "p": 7,
-    "bo": 1,
-    "bd": 2,
-    "bp": 305,
-    "bc": 371
-   },
-   {
-    "c": "Castres",
-    "pts": 19,
-    "j": 12,
-    "g": 4,
-    "n": 0,
     "p": 8,
-    "bo": 0,
+    "bo": 1,
     "bd": 3,
-    "bp": 235,
-    "bc": 333
+    "bp": 342,
+    "bc": 410
    },
    {
     "c": "Perpignan",
-    "pts": 16,
-    "j": 12,
-    "g": 3,
+    "pts": 20,
+    "j": 13,
+    "g": 4,
     "n": 0,
     "p": 9,
     "bo": 0,
     "bd": 4,
-    "bp": 315,
-    "bc": 444
+    "bp": 332,
+    "bc": 459
    },
    {
     "c": "Vannes",
-    "pts": 16,
-    "j": 12,
-    "g": 3,
+    "pts": 20,
+    "j": 13,
+    "g": 4,
     "n": 1,
     "p": 8,
     "bo": 1,
     "bd": 1,
-    "bp": 292,
-    "bc": 358
+    "bp": 324,
+    "bc": 388
+   },
+   {
+    "c": "Castres",
+    "pts": 19,
+    "j": 13,
+    "g": 4,
+    "n": 0,
+    "p": 9,
+    "bo": 0,
+    "bd": 3,
+    "bp": 252,
+    "bc": 378
    }
   ]
  },
@@ -311,7 +311,9 @@
    "heure": "16:00",
    "dom": "Castres",
    "ext": "UBB",
-   "j": 13
+   "j": 13,
+   "sd": 17,
+   "se": 45
   },
   {
    "comp": "t14",
@@ -513,6 +515,22 @@
    "titre": "Moefana forfait, touché au genou",
    "texte": "Victime d’une torsion du genou, le centre Yoram Moefana manquera le déplacement à Castres. La durée de son absence n’a pas été communiquée.",
    "source": "https://www.rugbypass.com/news/jalibert-retour-bordeaux-castres/"
+  },
+  {
+   "id": "2026-12-27-castres-ubb-victoire",
+   "date": "2026-12-27",
+   "type": "info",
+   "titre": "Large succès de l’UBB à Castres",
+   "texte": "L’UBB l’emporte 45-17 à Pierre-Fabre en inscrivant six essais, avec le bonus offensif à la clé. Deux essais sont venus dès les cinq premières minutes.",
+   "source": "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-13-resultats-stats/"
+  },
+  {
+   "id": "2026-12-27-classement-j13",
+   "date": "2026-12-27",
+   "type": "info",
+   "titre": "Fin de la phase aller : l’UBB 4e",
+   "texte": "Après la 13e journée, Pau termine en tête avec 46 points devant Toulouse (43) et Montpellier (38). L’UBB remonte à la 4e place avec 37 points, à égalité avec Lyon.",
+   "source": "https://www.rugbypass.com/fr/live/pau-vs-stade-francais/table/"
   }
  ]
 }
