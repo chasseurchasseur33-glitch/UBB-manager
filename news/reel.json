@@ -1,6 +1,6 @@
 {
  "v": 1,
- "maj": "2026-12-26T16:30:00+01:00",
+ "maj": "2026-12-27T06:37:00+01:00",
  "saison": "2026-27",
  "classement": {
   "apres": 12,
@@ -495,6 +495,24 @@
    "titre": "Castres – UBB dimanche à 16 h",
    "texte": "13e journée : l’UBB se déplace à Castres, au stade Pierre-Fabre, dimanche 27 décembre à 16 h.",
    "source": "https://itsrugby.fr/competitions/top-14/"
+  },
+  {
+   "id": "2026-12-24-jalibert-retour",
+   "date": "2026-12-24",
+   "type": "retour",
+   "joueur": "Matthieu Jalibert",
+   "titre": "Jalibert de retour pour Castres",
+   "texte": "Gêné à l’ischio droit et ménagé contre Pau, Matthieu Jalibert s’est entraîné normalement cette semaine. Il devrait être à l’ouverture à Castres dimanche.",
+   "source": "https://www.rugbypass.com/news/jalibert-retour-bordeaux-castres/"
+  },
+  {
+   "id": "2026-12-24-moefana",
+   "date": "2026-12-24",
+   "type": "blessure",
+   "joueur": "Yoram Moefana",
+   "titre": "Moefana forfait, touché au genou",
+   "texte": "Victime d’une torsion du genou, le centre Yoram Moefana manquera le déplacement à Castres. La durée de son absence n’a pas été communiquée.",
+   "source": "https://www.rugbypass.com/news/jalibert-retour-bordeaux-castres/"
   }
  ]
 }
