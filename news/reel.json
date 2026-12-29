@@ -1,6 +1,6 @@
 {
  "v": 1,
- "maj": "2026-12-27T23:43:00+01:00",
+ "maj": "2026-12-29T06:45:00+01:00",
  "saison": "2026-27",
  "classement": {
   "apres": 13,
@@ -447,7 +447,7 @@
   {
    "comp": "cc",
    "date": "2027-01-10",
-   "heure": null,
+   "heure": "16:15",
    "dom": "UBB",
    "ext": "Munster",
    "j": 3
@@ -455,7 +455,7 @@
   {
    "comp": "cc",
    "date": "2027-01-16",
-   "heure": null,
+   "heure": "16:15",
    "dom": "Bristol",
    "ext": "UBB",
    "j": 4
@@ -531,6 +531,14 @@
    "titre": "Fin de la phase aller : l’UBB 4e",
    "texte": "Après la 13e journée, Pau termine en tête avec 46 points devant Toulouse (43) et Montpellier (38). L’UBB remonte à la 4e place avec 37 points, à égalité avec Lyon.",
    "source": "https://www.rugbypass.com/fr/live/pau-vs-stade-francais/table/"
+  },
+  {
+   "id": "2026-12-29-horaires-cc",
+   "date": "2026-12-29",
+   "type": "info",
+   "titre": "Munster et Bristol à 16 h 15",
+   "texte": "En Champions Cup, l’UBB reçoit le Munster le dimanche 10 janvier puis se rend à Bristol le samedi 16 janvier, les deux fois à 16 h 15 (heure de Paris).",
+   "source": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
   }
  ]
 }
