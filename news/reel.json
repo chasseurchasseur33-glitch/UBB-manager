@@ -1,6 +1,6 @@
 {
  "v": 1,
- "maj": "2026-12-29T06:45:00+01:00",
+ "maj": "2027-01-01T06:36:00+01:00",
  "saison": "2026-27",
  "classement": {
   "apres": 13,
@@ -539,6 +539,49 @@
    "titre": "Munster et Bristol à 16 h 15",
    "texte": "En Champions Cup, l’UBB reçoit le Munster le dimanche 10 janvier puis se rend à Bristol le samedi 16 janvier, les deux fois à 16 h 15 (heure de Paris).",
    "source": "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
+  },
+  {
+   "id": "2026-12-30-ubb-perpignan",
+   "date": "2026-12-30",
+   "type": "info",
+   "titre": "UBB – Perpignan samedi à 16 h 35",
+   "texte": "14e journée : l’UBB reçoit Perpignan samedi 2 janvier à 16 h 35 pour ouvrir la phase retour.",
+   "source": "https://www.rugbypass.com/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
+  },
+  {
+   "id": "2026-12-30-page-relo-retour",
+   "date": "2026-12-30",
+   "type": "retour",
+   "joueur": "Martin Page-Relo",
+   "titre": "Page-Relo proche d’un retour",
+   "texte": "Absent depuis la mi-octobre à cause d’une blessure à l’épaule, le demi de mêlée Martin Page-Relo pourrait retrouver le groupe contre Perpignan.",
+   "source": "https://www.rugbypass.com/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
+  },
+  {
+   "id": "2026-12-30-janse-van-rensburg-retour",
+   "date": "2026-12-30",
+   "type": "retour",
+   "joueur": "Rohan Janse van Rensburg",
+   "titre": "Janse van Rensburg remis",
+   "texte": "Rétabli d’une blessure à la cuisse, le centre sud-africain Rohan Janse van Rensburg s’entraîne de nouveau normalement.",
+   "source": "https://www.rugbypass.com/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
+  },
+  {
+   "id": "2026-12-30-cazeaux",
+   "date": "2026-12-30",
+   "type": "blessure",
+   "joueur": "Cyril Cazeaux",
+   "titre": "Cazeaux touché à l’épaule",
+   "texte": "Le deuxième-ligne Cyril Cazeaux figure à l’infirmerie avec une blessure à l’épaule avant la réception de Perpignan. La durée de son absence n’a pas été précisée.",
+   "source": "https://www.rugbypass.com/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
+  },
+  {
+   "id": "2026-12-30-coleman-moefana",
+   "date": "2026-12-30",
+   "type": "info",
+   "titre": "Coleman et Moefana en réathlétisation",
+   "texte": "Adam Coleman (cervicales) et Yoram Moefana (genou) ont repris la course mais restent en réathlétisation, sans date de retour annoncée.",
+   "source": "https://www.rugbypass.com/news/ubb-un-revenant-attendu-pour-la-reception-de-perpignan/"
   }
  ]
 }
